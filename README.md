@@ -79,3 +79,5 @@ You should see the output `2 + 3 = 5`.
 ## Summary
 
 In this example, we created a simple Rust function, compiled it to WebAssembly using `wasm-pack`, and used it in a Node.js application. This demonstrates how to integrate Rust and WebAssembly with Node.js using `pnpm`.
+
+This text is test.
